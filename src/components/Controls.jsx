@@ -13,7 +13,7 @@ const Controls = ({ onFilterChange, onShuffle, onSetView, currentFilter }) => {
       </div>
       <div className="actions">
         <button onClick={onShuffle} className="btn-secondary">Shuffle</button>
-        <button onClick={() => onSetView('quiz')} className="btn-primary">Start Quiz</button>
+        <button onClick={() => onSetView('quiz')} className="btn-primary">Quiz</button>
       </div>
     </div>
   );

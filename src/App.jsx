@@ -90,7 +90,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>SAT Smart Vocab</h1>
+      <h1>SAT Vocab</h1>
       <div className="progress-tracker">
         <p>{masterCount} / {allWords.length} words mastered</p>
         <div className="progress-bar-container">

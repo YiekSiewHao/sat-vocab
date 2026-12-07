@@ -39,7 +39,7 @@ const WordCard = ({ wordData, onToggleOpen, onUpdateStatus, isOpen }) => {
             Still Learning
           </button>
           <button onClick={(e) => handleStatusUpdate(e, 'mastered')} className="btn-mastered">
-            Mastered!
+            Mastered
           </button>
         </div>
       </div>

@@ -89,8 +89,8 @@ const QuizView = ({ words, onSetView, onUpdateStatus }) => {
       </div>
       {selectedAnswer && (
         <div className="quiz-feedback">
-          {isCorrect ? <p className="feedback-correct">Correct!</p> : <p className="feedback-incorrect">Not quite. Keep trying!</p>}
-          <button onClick={generateQuestion} className="btn-primary">Next Question →</button>
+          {isCorrect ? <p className="feedback-correct">Correct!</p> : <p className="feedback-incorrect">Not quite.</p>}
+          <button onClick={generateQuestion} className="btn-primary">Next →</button>
         </div>
       )}
       <button onClick={() => onSetView('study')} className="btn-secondary back-to-study">Exit Quiz</button>
